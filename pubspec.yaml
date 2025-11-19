@@ -1,0 +1,51 @@
+name: pinapp_challenge
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  go_router: ^17.0.0
+  flutter_riverpod: ^3.0.3
+  dio: ^5.9.0
+  riverpod: ^3.0.3
+  riverpod_annotation: ^3.0.3
+  flutter_launcher_icons: ^0.14.4
+  envied: ^1.3.1
+  mocktail: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+ 
+  flutter_lints: ^5.0.0
+  riverpod_generator: ^3.0.3
+  build_runner: ^2.7.1
+  envied_generator: any
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/image/app_icon.png" 
+
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/image/
+  
+  fonts:
+    - family: ElmsSans
+      fonts:
+        - asset: assets/fonts/ElmsSans.ttf

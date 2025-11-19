@@ -1,0 +1,11 @@
+- Initial commit
+- Added Home UI
+- Added Posts UI
+- Added Comments UI
+- Implemented search bar to filter posts
+- Implemented floating button to mark post as favourite
+- Added refresh indicators
+- Created environment variables
+- Created posts and comments request methods
+- Implemented routes
+- Added methods tests
