@@ -30,6 +30,7 @@ class HomeAppBar extends ConsumerWidget implements PreferredSizeWidget {
         Strings.appTitle,
         style: TextStyleTheme.titleTextStyle.copyWith(color: Colors.white),
       ),
+      centerTitle: true,
       actions: [
         posts.when(
           data: (data) => data == null
