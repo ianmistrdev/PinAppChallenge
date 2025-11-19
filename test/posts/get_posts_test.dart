@@ -10,7 +10,7 @@ class MockPostsRepository extends Mock implements PostsRepository {}
 
 void main() {
   test('Get posts test', () async {
-    final mockRepo = MockPostsRepository();
+    final mockPostsRepository = MockPostsRepository();
 
     final fakePostsList = [
       Post(
@@ -31,10 +31,14 @@ void main() {
       ),
     ];
 
-    when(() => mockRepo.getPosts()).thenAnswer((_) async => fakePostsList);
+    when(
+      () => mockPostsRepository.getPosts(),
+    ).thenAnswer((_) async => fakePostsList);
 
     final container = ProviderContainer(
-      overrides: [postsRepositoryProvider.overrideWithValue(mockRepo)],
+      overrides: [
+        postsRepositoryProvider.overrideWithValue(mockPostsRepository),
+      ],
     );
     final state = await container
         .read(postsListControllerProvider.notifier)
