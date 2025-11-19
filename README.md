@@ -1,6 +1,7 @@
 # pinapp_challenge
 
-PinApp Challenge: Una App para ver posts, likearlos y leer comentarios
+PinApp Challenge: Una app Flutter para ver posts, 'likearlos' y leer comentarios.
+Para correr en plataformas iOS y Android.
 
 ## Generar las variables de entorno
 
